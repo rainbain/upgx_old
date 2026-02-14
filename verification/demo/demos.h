@@ -24,3 +24,4 @@ typedef struct {
 extern demo_t* demos[];
 
 extern demo_t* demo_get(const char* name);
+
